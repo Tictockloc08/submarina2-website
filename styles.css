@@ -786,6 +786,20 @@ main {
   opacity: 0.85;
 }
 
+.footer-credit {
+  margin-top: 1.25rem !important;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+.footer-credit a {
+  color: var(--gold);
+  font-weight: 600;
+  text-decoration: none;
+}
+.footer-credit a:hover {
+  text-decoration: underline;
+}
+
 /* Sticky call bar — visible on mobile, tap target */
 .sticky-call {
   position: fixed;
